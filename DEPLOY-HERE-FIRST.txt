@@ -1,8 +1,0 @@
-ITS AYUSH V8.5 — IMPORTANT
-
-This is a flat package. NO folders are required or included.
-Upload every file from this ZIP directly into the same public_html / public web root directory.
-Do not upload an outer project folder. Do not create assets/ or visuals/ directories.
-index.html must sit beside style.css, image-fixes.css, JS files, logo, favicon and SVG files.
-
-If your hosting accepts only a single file and not multiple root files, this multi-file static website cannot be deployed unchanged; the host must allow multiple files in one directory.
