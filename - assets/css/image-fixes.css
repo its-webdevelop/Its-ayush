@@ -1,0 +1,286 @@
+/* ITS AYUSH V8.1 — image and profile corrections. Loaded after all legacy styles. */
+/* Local logo is intentionally displayed without a CSS circular crop; the emblem is part of the artwork. */
+.navbar .ia-brand > img,
+.ia-brand > img {
+  display:block !important;
+  flex:0 0 52px !important;
+  width:52px !important;
+  height:52px !important;
+  max-width:52px !important;
+  object-fit:contain !important;
+  object-position:center !important;
+  border-radius:0 !important;
+  padding:0 !important;
+  background:transparent !important;
+  opacity:1 !important;
+  visibility:visible !important;
+}
+.hero-brand-lockup > img,
+.footer-logo > img,
+.ia-loader-logo {
+  display:block !important;
+  object-fit:contain !important;
+  object-position:center !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  opacity:1 !important;
+  visibility:visible !important;
+}
+/* The About portrait must be a rounded rectangle, never a circle or spinning mask. */
+.profile-image-container#about-profile-card {
+  position:relative !important;
+  display:block !important;
+  width:min(360px,100%) !important;
+  height:460px !important;
+  aspect-ratio:9 / 11 !important;
+  flex:0 1 360px !important;
+  box-sizing:border-box !important;
+  padding:7px !important;
+  overflow:hidden !important;
+  border:0 !important;
+  border-radius:24px !important;
+  clip-path:none !important;
+  -webkit-mask:none !important;
+  mask:none !important;
+  background:linear-gradient(145deg,#e8bd62,#6f5427 48%,#d9b56b) !important;
+  box-shadow:0 28px 80px rgba(0,0,0,.48),0 0 32px rgba(232,189,98,.10) !important;
+  animation:none !important;
+  transform:none !important;
+  transform-style:flat !important;
+  perspective:none !important;
+  cursor:default !important;
+}
+.profile-image-container#about-profile-card::before,
+.profile-image-container#about-profile-card::after {
+  content:none !important;
+  display:none !important;
+  animation:none !important;
+  background:none !important;
+}
+.profile-image-container#about-profile-card .profile-image-inner {
+  position:relative !important;
+  display:block !important;
+  z-index:1 !important;
+  width:100% !important;
+  height:100% !important;
+  min-width:0 !important;
+  min-height:0 !important;
+  overflow:hidden !important;
+  border:0 !important;
+  border-radius:17px !important;
+  clip-path:none !important;
+  -webkit-mask:none !important;
+  mask:none !important;
+  background:#15120d !important;
+  transform:none !important;
+}
+.profile-image-container#about-profile-card .ia-profile-photo {
+  position:relative !important;
+  display:block !important;
+  z-index:2 !important;
+  width:100% !important;
+  height:100% !important;
+  max-width:none !important;
+  max-height:none !important;
+  object-fit:cover !important;
+  object-position:center 26% !important;
+  border:0 !important;
+  border-radius:12px !important;
+  clip-path:none !important;
+  -webkit-mask:none !important;
+  mask:none !important;
+  filter:none !important;
+  transform:none !important;
+  opacity:1 !important;
+  visibility:visible !important;
+}
+.profile-image-container#about-profile-card:hover,
+.profile-image-container#about-profile-card:hover .ia-profile-photo {
+  transform:none !important;
+}
+/* Prevent a logo badge from sitting on top of the actual portrait. */
+.profile-image-container#about-profile-card .ia-about-logo-badge {display:none !important;}
+@media (max-width:760px) {
+  .navbar .ia-brand > img,.ia-brand > img {flex-basis:46px !important;width:46px !important;height:46px !important;max-width:46px !important;}
+}
+@media (max-width:576px) {
+  .profile-image-container#about-profile-card {
+    width:min(330px,86vw) !important;
+    height:auto !important;
+    aspect-ratio:4 / 5 !important;
+    flex-basis:auto !important;
+  }
+}
+
+/* V8.2: stable local logo rendering across nested/root deployment paths. */
+.navbar .ia-brand > img, .ia-brand > img {
+  width:48px !important; height:48px !important; flex:0 0 48px !important;
+  object-fit:contain !important; object-position:center !important;
+  border-radius:0 !important; clip-path:none !important;
+  -webkit-mask:none !important; mask:none !important;
+}
+.ia-loader-logo { width:86px !important; height:86px !important; }
+.hero-brand-lockup > img { width:70px !important; height:70px !important; }
+.footer-logo > img { width:44px !important; height:44px !important; }
+
+
+/* V8.3 — final image rendering overrides. This block intentionally loads last. */
+.navbar .ia-brand > img, .ia-brand > img {
+  display:block !important; width:48px !important; height:48px !important;
+  flex:0 0 48px !important; max-width:48px !important; max-height:48px !important;
+  object-fit:contain !important; object-position:center !important;
+  border:0 !important; border-radius:0 !important; padding:0 !important;
+  clip-path:none !important; -webkit-mask:none !important; mask:none !important;
+  background:transparent !important; opacity:1 !important; visibility:visible !important;
+}
+.ia-loader-logo, .hero-brand-lockup > img, .footer-logo > img {
+  display:block !important; object-fit:contain !important; object-position:center !important;
+  border:0 !important; border-radius:0 !important; clip-path:none !important;
+  -webkit-mask:none !important; mask:none !important; background:transparent !important;
+  opacity:1 !important; visibility:visible !important;
+}
+.profile-image-container#about-profile-card {
+  display:block !important; position:relative !important;
+  width:min(360px, 100%) !important; height:auto !important;
+  aspect-ratio:3 / 4 !important; flex:0 1 360px !important;
+  box-sizing:border-box !important; padding:6px !important;
+  overflow:hidden !important; border:0 !important; border-radius:22px !important;
+  clip-path:none !important; -webkit-mask:none !important; mask:none !important;
+  background:linear-gradient(145deg,#e8bd62,#6f5427 48%,#d9b56b) !important;
+  box-shadow:0 24px 64px rgba(0,0,0,.46),0 0 28px rgba(232,189,98,.12) !important;
+  animation:none !important; transform:none !important;
+  transform-style:flat !important; perspective:none !important;
+}
+.profile-image-container#about-profile-card::before,
+.profile-image-container#about-profile-card::after {
+  content:none !important; display:none !important; animation:none !important;
+  background:none !important; transform:none !important;
+}
+.profile-image-container#about-profile-card .profile-image-inner {
+  display:block !important; position:relative !important; z-index:1 !important;
+  width:100% !important; height:100% !important; min-width:0 !important; min-height:0 !important;
+  overflow:hidden !important; border:0 !important; border-radius:16px !important;
+  clip-path:none !important; -webkit-mask:none !important; mask:none !important;
+  background:#15120d !important; transform:none !important;
+}
+.profile-image-container#about-profile-card .ia-profile-photo {
+  display:block !important; position:relative !important; z-index:2 !important;
+  width:100% !important; height:100% !important; max-width:none !important; max-height:none !important;
+  object-fit:cover !important; object-position:center center !important;
+  border:0 !important; border-radius:12px !important; clip-path:none !important;
+  -webkit-mask:none !important; mask:none !important; filter:none !important;
+  transform:none !important; opacity:1 !important; visibility:visible !important;
+}
+.profile-image-container#about-profile-card:hover,
+.profile-image-container#about-profile-card:hover .ia-profile-photo {transform:none !important;}
+.ia-project-visual, .ia-gallery-image {
+  display:block !important; width:100% !important; height:100% !important;
+  max-width:100% !important; object-fit:cover !important; object-position:center !important;
+  opacity:1 !important; visibility:visible !important;
+}
+.ia-business-tile img {
+  display:block !important; width:100% !important; max-width:100% !important;
+  height:auto !important; object-fit:cover !important; opacity:1 !important; visibility:visible !important;
+}
+@media (max-width:576px) {
+  .profile-image-container#about-profile-card {
+    width:min(330px,86vw) !important; height:auto !important;
+    aspect-ratio:3 / 4 !important; flex-basis:auto !important;
+  }
+  .navbar .ia-brand > img, .ia-brand > img {
+    width:42px !important; height:42px !important; flex-basis:42px !important;
+  }
+}
+
+
+/* V8.5 FLAT: full image previews, no nested asset paths. */
+.ia-project-visual, .ia-gallery-image {
+  object-fit: contain !important;
+  object-position: center center !important;
+  background: #090908 !important;
+}
+.ia-business-tile img {
+  object-fit: contain !important;
+  object-position: center center !important;
+  background: #090908 !important;
+}
+
+
+/* V8.6 IMAGE REPAIR — local raster images, no remote image-host dependency. */
+.navbar .ia-brand > img, .ia-brand > img {
+  display:block !important; flex:0 0 54px !important; width:54px !important; height:54px !important;
+  max-width:54px !important; max-height:54px !important; object-fit:contain !important;
+  object-position:center !important; border:0 !important; border-radius:0 !important;
+  padding:0 !important; background:transparent !important; opacity:1 !important; visibility:visible !important;
+}
+.ia-loader-logo, .hero-brand-lockup > img, .footer-logo > img {
+  display:block !important; object-fit:contain !important; object-position:center !important;
+  border:0 !important; border-radius:0 !important; opacity:1 !important; visibility:visible !important;
+}
+.ia-loader-logo { width:96px !important; height:96px !important; }
+.hero-brand-lockup > img { width:76px !important; height:76px !important; }
+.footer-logo > img { width:54px !important; height:54px !important; }
+.ia-portfolio-img { position:relative !important; display:block !important; height:220px !important; min-height:220px !important; overflow:hidden !important; background:#0b0b09 !important; }
+.ia-portfolio-img > .ia-project-visual { position:absolute !important; inset:0 !important; display:block !important; width:100% !important; height:100% !important; min-height:0 !important; max-width:none !important; object-fit:cover !important; object-position:center !important; opacity:1 !important; visibility:visible !important; z-index:0 !important; }
+.ia-preview-label { z-index:3 !important; }
+.ia-gallery-media { position:relative !important; overflow:hidden !important; background:#10100e !important; }
+.ia-gallery-media > .ia-gallery-image { display:block !important; width:100% !important; height:100% !important; max-width:none !important; object-fit:cover !important; object-position:center !important; opacity:1 !important; visibility:visible !important; }
+.ia-business-tile { overflow:hidden !important; }
+.ia-business-tile > img { display:block !important; flex:0 0 112px !important; width:112px !important; height:76px !important; object-fit:cover !important; object-position:center !important; opacity:1 !important; visibility:visible !important; }
+@media(max-width:760px){ .navbar .ia-brand > img,.ia-brand > img{width:46px !important;height:46px !important;flex-basis:46px !important;} }
+
+
+/* V8.7 — exact owner-supplied portrait + guaranteed flat-host image rendering. */
+#about-profile-card {
+  width: min(360px, 92vw) !important;
+  height: auto !important;
+  aspect-ratio: 4 / 5 !important;
+  overflow: hidden !important;
+  border-radius: 22px !important;
+  clip-path: none !important;
+  -webkit-mask: none !important;
+  mask: none !important;
+  transform: none !important;
+  animation: none !important;
+}
+#about-profile-card .profile-image-inner {
+  width: 100% !important;
+  height: 100% !important;
+  overflow: hidden !important;
+  border-radius: 16px !important;
+}
+#about-profile-card img.ia-profile-photo {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  background: #090908 !important;
+  border-radius: 12px !important;
+  clip-path: none !important;
+  -webkit-mask: none !important;
+  mask: none !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  filter: none !important;
+  transform: none !important;
+}
+.navbar .ia-brand > img, .ia-brand > img {
+  display: block !important;
+  width: 52px !important;
+  height: 52px !important;
+  max-width: 52px !important;
+  max-height: 52px !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  clip-path: none !important;
+  background: transparent !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+@media (max-width: 576px) {
+  #about-profile-card { width: min(330px, 88vw) !important; aspect-ratio: 4 / 5 !important; }
+  .navbar .ia-brand > img, .ia-brand > img { width: 44px !important; height: 44px !important; }
+}

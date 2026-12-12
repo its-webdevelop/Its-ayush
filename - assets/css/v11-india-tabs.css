@@ -1,0 +1,11 @@
+/* ITS AYUSH V11 — Indian-market polish and accessible tab navigation */
+.ia-section-tabs{position:relative;z-index:5;background:rgba(8,8,7,.94);border-top:1px solid rgba(232,189,98,.08);border-bottom:1px solid rgba(232,189,98,.14);backdrop-filter:blur(16px)}
+.ia-section-tabs-inner{display:flex;align-items:center;gap:8px;overflow-x:auto;scrollbar-width:thin;padding-top:12px;padding-bottom:12px;white-space:nowrap}
+.ia-section-tabs-label{font-size:.66rem;letter-spacing:.18em;color:#c59a4e;font-weight:700;margin-right:5px;flex:0 0 auto}
+.ia-section-tabs a{display:inline-flex;align-items:center;justify-content:center;padding:8px 13px;border:1px solid rgba(232,189,98,.16);border-radius:999px;color:#d7d0c4;font-size:.78rem;text-decoration:none;flex:0 0 auto;transition:background .2s ease,border-color .2s ease,color .2s ease}
+.ia-section-tabs a:hover,.ia-section-tabs a:focus-visible{background:rgba(232,189,98,.12);border-color:rgba(232,189,98,.5);color:#f4d38f;outline:none}
+.ia-tab-list{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin:0 auto 28px}
+.ia-tab-list [role=tab]{cursor:pointer}
+.ia-tab-list [role=tab]:focus-visible{outline:2px solid #e8bd62;outline-offset:3px}
+#portfolio-grid-panel:focus-visible,#gallery-grid-panel:focus-visible{outline:1px solid rgba(232,189,98,.3);outline-offset:8px}
+@media(max-width:760px){.ia-section-tabs-inner{padding-left:18px;padding-right:18px}.ia-section-tabs-label{display:none}.ia-section-tabs a{padding:8px 11px;font-size:.74rem}.ia-tab-list{flex-wrap:nowrap;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:thin}.ia-tab-list [role=tab]{flex:0 0 auto}}
