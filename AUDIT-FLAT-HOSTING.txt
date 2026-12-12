@@ -1,0 +1,5 @@
+ITS AYUSH — Flat Hosting Notes
+
+All website files are now located together in the repository root. No assets/, visuals/, css/, js/, images/, or docs/ folders are required by this build.
+
+The main HTML and CSS use root-level filenames for images, stylesheets, and scripts. See FLAT-BUILD-TEST-REPORT.md for the static validation results and remaining live-deployment checks.

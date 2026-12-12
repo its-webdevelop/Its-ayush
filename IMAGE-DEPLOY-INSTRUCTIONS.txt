@@ -1,0 +1,10 @@
+ITS AYUSH V8.6 — LOCAL IMAGE REPAIR
+
+1. Extract this ZIP.
+2. Upload ALL extracted files together into the SAME hosting directory as index.html (for example public_html).
+3. Do not place images inside a folder. All image files are in the root beside index.html.
+4. Do not upload only index.html. The project needs its CSS, JavaScript and image files too.
+5. Open IMAGE-PREVIEW.html on your domain first. Every image card should report Loaded successfully.
+6. Then open index.html and hard refresh with Ctrl+Shift+R.
+
+The profile photo and project artwork now load from local JPG/PNG files. The displayed image tags no longer depend on ImgBB, and project previews are eager-loaded so they appear as soon as the page renders.

@@ -1,0 +1,12 @@
+ITS AYUSH — DEPLOY THIS FLAT PACKAGE
+
+1. Extract the ZIP.
+2. Open the extracted folder. All website files are directly inside it.
+3. Copy all files into the root of your GitHub repository. Do not create any subfolders.
+4. Confirm index.html, style.css, logo-mark.png, cursor.js, and vercel.json are together in the repository root.
+5. Remove the old assets/ and docs/ folders from the repository only after backing up the repository and confirming the new root-level files are present.
+6. Commit and push to the branch connected to Vercel.
+
+Vercel: Framework Preset Other; Root Directory ./; no build command; Output Directory .
+
+The contact form keeps the Firebase setup from the supplied V11 website. Verify the Firebase project and Firestore security rules before using the live enquiry form.
