@@ -1,9 +1,0 @@
-V8.5 FLAT HOSTING AUDIT
-
-- Flat package: all project files are in archive root; no nested folders.
-- Image source links are direct i.ibb.co links; verified through ImgBB image page link targets on 2026-12-12.
-- All old assets/visuals/*.svg fallback references changed to root-level *.svg filenames.
-- Site portrait and logo use direct image URLs with same-directory local fallback files.
-- Gallery and portfolio artwork uses object-fit: contain to avoid cropping the supplied preview artwork.
-- Favicon manifest MIME type is image/png and dimensions are 512x512.
-- Live deployment, external image delivery through the user's host, Firebase writes, and browser/device testing remain unverified.
