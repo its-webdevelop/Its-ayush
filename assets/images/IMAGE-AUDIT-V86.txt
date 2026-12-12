@@ -1,0 +1,19 @@
+ITS AYUSH V8.6 IMAGE AUDIT
+
+PASS — no external ImgBB image src in index
+PASS — logo mark referenced
+PASS — portrait local
+PASS — all seven preview JPGs referenced
+PASS — all expected image files exist
+PASS — all files flat
+
+Image file sizes (bytes):
+logo-mark.png: 98604
+portrait-ayush.jpg: 55767
+preview-business.jpg: 93780
+preview-ai-blog.jpg: 70830
+preview-content-hub.jpg: 80004
+preview-education.jpg: 72152
+preview-dashboard.jpg: 74132
+preview-branding.jpg: 53825
+preview-mobile.jpg: 56825
