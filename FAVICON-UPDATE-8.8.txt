@@ -1,9 +1,0 @@
-ITS AYUSH V8.8 — NEW CROWN IA FAVICON
-
-This update replaces favicon.png and adds favicon.ico plus 16/32/48 PNGs,
-Apple touch icon and Android Chrome icons. All files are in the website root;
-no folders are required. index.html and manifest.webmanifest are updated
-with cache-busting version 8.8-crown-favicon.
-
-Deploy by extracting every file directly into the same public_html/web-root
-directory, overwriting the previous website files. Then hard-refresh the site.
